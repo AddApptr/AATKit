@@ -34,8 +34,8 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "AATKit",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/AATKit.zip",
-            checksum: "55a6c714f932faac9538c7085ec5965928e3c42ddfeab7e14f3d3b8923783ba3"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/AATKit.zip",
+            checksum: "5805a7764ae5d8a828c61b37c99154079f42bb1711ea303a7c4d071f7a67b433"
         ),
     ]
 )
